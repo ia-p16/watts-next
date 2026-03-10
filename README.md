@@ -30,3 +30,13 @@ A few words on how it works: `uv` will use the information stored in the followi
     * for "interactive" execution, you can do `uv run ipython`, then input `%run script_wanted.py` into `ipython`.
 
 Note that prefixing the command with `uv run ...` is needed, as it will call the librairies installed **within** the project environment. The project environment is stored within the folder of the project, and is thus local; this is different from the way `pyenv` handles environments (which are activable from anywhere in the filesystem).
+
+## TODO?
+
+* Find a way to store the datasets used so that everyone can have access to them easily. We could setup a remote share (e.g `Slices`), and write a snippet code to download from it (e.g, `from package.datasets load_data`).
+
+## Ideas
+
+### Including `shapash` into the use-case
+
+At the moment, `shapash` only handles tabular data. An idea to integrate `shapash` could be to model the time series used as `ARIMA` processes, which only have a handful of parameters. Then, according to the tasks decided upon, we could evaluate using `shapash` how those `ARIMA` parameters influence the results of the tasks.
