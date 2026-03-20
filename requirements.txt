@@ -1,0 +1,38 @@
+# Core data processing
+polars>=1.0
+pandas>=2.0
+pyarrow>=14.0        # Required for Parquet support in both polars and pandas
+
+# Data cleaning & feature engineering
+skrub>=0.3
+
+# Wikidata entity linking
+SPARQLWrapper>=2.0 # Required by sparql-dataframe
+sparql-dataframe>=0.4
+
+# Time series forecasting
+aeon>=0.9
+pmdarima>=2.0        # Used by aeon's AutoARIMA under the hood
+
+# Model explainability
+shapash>=2.3
+
+# Time series ML
+tslearn>=0.6
+
+# Prediction intervals
+mapie>=0.8
+
+# Geospatial visualisation
+geopandas>=0.14
+
+# Plotting
+matplotlib>=3.8
+seaborn>=0.13
+
+# scikit-learn (required by shapash, mapie, tslearn)
+scikit-learn>=1.3
+
+# Jupyter notebooks
+jupyter>=1.0
+ipykernel>=6.0

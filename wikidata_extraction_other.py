@@ -2,6 +2,7 @@ import time
 from pandas import DataFrame
 import pandas
 import sparql_dataframe
+import os
 
 # Gets the name, URI, INSEE code, population and area in square kilometers
 def get_wikidata_sparql_query(query_limit = 1000, query_offset = 0):
@@ -88,5 +89,5 @@ def retrieve_result_by_pagination(endpoint: str, query_gen, result_filename: str
     return final_result
 
 # retrieve_result_by_pagination(endpoint="https://rdf.insee.fr/sparql", query_gen=get_insee_sparql_query, result_filename="insee_data_all.csv", query_limit=1000)
-retrieve_result_by_pagination(endpoint="https://query.wikidata.org/sparql", query_gen=get_wikidata_sparql_query, result_filename="wikidata_data_all.csv", query_limit=1000)
+retrieve_result_by_pagination(endpoint="https://query.wikidata.org/sparql", query_gen=get_wikidata_sparql_query, result_filename=os.path.join("data", "wikidata_data_all.csv"), query_limit=1000)
 
