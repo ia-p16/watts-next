@@ -1,7 +1,7 @@
 # %%
 import pandas as pd
-
-energy = pd.read_parquet("consommation-annuelle-d-electricite-et-gaz-par-commune.parquet")
+import os
+energy = pd.read_parquet(os.path.join("data", "consommation-annuelle-d-electricite-et-gaz-par-commune.parquet"))
 energy
 
 # %%
@@ -46,7 +46,7 @@ elec_2023
 # %%
 import geopandas as gpd
 
-departments = gpd.read_file("../datasets/departements.geojson")
+departments = gpd.read_file(os.path.join("data", "departements.geojson"))
 departments.columns
 departments.head()
 
@@ -121,3 +121,5 @@ interact(
         continuous_update=False,
     ),
 )
+
+# %%
